@@ -11,7 +11,19 @@ namespace MinimalApi.Infraestrutura.Db
         {
             _configuracaoAppSettings = configuracaoAppSettings;
         }
-        public DbSet<Administrador> Adminitradores { get; set; }
+        public DbSet<Administrador> Administradores { get; set; }
+        public DbSet<Veiculo> Veiculos { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            modelBuilder.Entity<Administrador>().HasData(new Administrador
+            {
+                Id = 1,
+                Email = "administador@teste.com",
+                Senha = "123456",
+                Perfil = "adm"
+            });
+        }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {

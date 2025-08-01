@@ -49,7 +49,7 @@ namespace MinimalApi.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Adminitradores");
+                    b.ToTable("Administradores");
                 });
 #pragma warning restore 612, 618
         }
