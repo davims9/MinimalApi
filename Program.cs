@@ -9,14 +9,15 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddScoped<IAdministradoServico, AdministradorServico>();
 
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
 builder.Services.AddDbContext<DbContexto>(options =>
 {
     options.UseMySql(builder.Configuration.GetConnectionString("MySql"), ServerVersion.AutoDetect(builder.Configuration.GetConnectionString("MySql")));
 });
 
 var app = builder.Build();
-
-
 
 app.MapPost("/login", ([FromBody] LoginDTO loginDTO, IAdministradoServico administradorServico)=> 
 {
@@ -32,6 +33,9 @@ app.MapPost("/login", ([FromBody] LoginDTO loginDTO, IAdministradoServico admini
     }
 
 });
+
+app.UseSwagger();
+app.UseSwaggerUI();
 
 app.Run();
 
