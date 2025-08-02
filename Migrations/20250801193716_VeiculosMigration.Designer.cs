@@ -56,7 +56,7 @@ namespace MinimalApi.Migrations
                         {
                             Id = 1,
                             Email = "administador@teste.com",
-                            Perfil = "adm",
+                            Perfil = "Adm",
                             Senha = "123456"
                         });
                 });

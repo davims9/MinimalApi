@@ -21,7 +21,7 @@ namespace MinimalApi.Infraestrutura.Db
                 Id = 1,
                 Email = "administador@teste.com",
                 Senha = "123456",
-                Perfil = "adm"
+                Perfil = "Adm"
             });
         }
 
