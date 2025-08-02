@@ -2,7 +2,6 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using MinimalApi.Dominio.DTOs;
 using MinimalApi.Dominio.Interfaces;
-using MinimalApi.Dominio.Servicos;
 using MinimalApi.Dominio.ModelViews;
 using MinimalApi.Infraestrutura.Db;
 using MinimalApi.Dominio.Entidades;
